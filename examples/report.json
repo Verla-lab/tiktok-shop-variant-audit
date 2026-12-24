@@ -1,0 +1,74 @@
+[
+  {
+    "product_id": "P1",
+    "variant_id": "BLUE-L",
+    "sku": "CUP-02",
+    "stock": 0,
+    "status": "sold_out",
+    "issues": []
+  },
+  {
+    "product_id": "P1",
+    "variant_id": "BLUE-S",
+    "sku": "CUP-01",
+    "stock": 12,
+    "status": "in_stock",
+    "issues": []
+  },
+  {
+    "product_id": "P1",
+    "variant_id": "RED-S",
+    "sku": "",
+    "stock": 3,
+    "status": "review",
+    "issues": [
+      "missing_sku"
+    ]
+  },
+  {
+    "product_id": "P2",
+    "variant_id": "TEA-L",
+    "sku": "TEA-02",
+    "stock": 6,
+    "status": "in_stock",
+    "issues": []
+  },
+  {
+    "product_id": "P2",
+    "variant_id": "TEA-S",
+    "sku": "TEA-01",
+    "stock": null,
+    "status": "review",
+    "issues": [
+      "missing_stock"
+    ]
+  },
+  {
+    "product_id": "P3",
+    "variant_id": "BOX-L",
+    "sku": "KIT-01",
+    "stock": 5,
+    "status": "review",
+    "issues": [
+      "shared_sku"
+    ]
+  },
+  {
+    "product_id": "P3",
+    "variant_id": "BOX-S",
+    "sku": "KIT-01",
+    "stock": 2,
+    "status": "review",
+    "issues": [
+      "shared_sku"
+    ]
+  },
+  {
+    "product_id": "P4",
+    "variant_id": "TRAY",
+    "sku": "TRAY-01",
+    "stock": 4,
+    "status": "in_stock",
+    "issues": []
+  }
+]

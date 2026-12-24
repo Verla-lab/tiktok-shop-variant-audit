@@ -1,0 +1,10 @@
+name: Reproduction
+description: Include a fictional input and the expected and actual results.
+body:
+  - type: textarea
+    id: details
+    attributes:
+      label: Reproduction
+      description: Do not share credentials or real business records.
+    validations:
+      required: true

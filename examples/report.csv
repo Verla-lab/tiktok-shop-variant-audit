@@ -1,0 +1,9 @@
+product_id,variant_id,sku,stock,status,issues
+P1,BLUE-L,CUP-02,0,sold_out,
+P1,BLUE-S,CUP-01,12,in_stock,
+P1,RED-S,,3,review,missing_sku
+P2,TEA-L,TEA-02,6,in_stock,
+P2,TEA-S,TEA-01,,review,missing_stock
+P3,BOX-L,KIT-01,5,review,shared_sku
+P3,BOX-S,KIT-01,2,review,shared_sku
+P4,TRAY,TRAY-01,4,in_stock,

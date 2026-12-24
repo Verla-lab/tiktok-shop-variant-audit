@@ -1,0 +1,10 @@
+name: Feature proposal
+description: Describe the offline task and an example of the output you need.
+body:
+  - type: textarea
+    id: details
+    attributes:
+      label: Feature proposal
+      description: Do not share credentials or real business records.
+    validations:
+      required: true

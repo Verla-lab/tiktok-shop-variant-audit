@@ -1,0 +1,9 @@
+product_id,variant_id,sku,stock
+P1,BLUE-S,CUP-01,12
+P1,BLUE-L,CUP-02,0
+P1,RED-S,,3
+P2,TEA-S,TEA-01,
+P2,TEA-L,TEA-02,6
+P3,BOX-S,KIT-01,2
+P3,BOX-L,KIT-01,5
+P4,TRAY,TRAY-01,4

@@ -1,0 +1,18 @@
+{
+  "slug": "tiktok-shop-variant-audit",
+  "proposed_owner": "Verla-lab",
+  "title": "How to Audit TikTok Shop Variants and Inventory with Python",
+  "description": "Check a normalized TikTok Shop CSV for missing SKUs, shared identifiers and stock errors. Export a per-variant review report in CSV or JSON.",
+  "topics": [
+    "tiktok-shop",
+    "python",
+    "inventory",
+    "csv",
+    "ecommerce",
+    "data-quality",
+    "json"
+  ],
+  "status": "engineering-review-pending",
+  "engineering_review": "pending",
+  "default_branch": "main"
+}
